@@ -815,7 +815,7 @@ class FilterQuery(QueryOption):
     """The $filter query option.
 
     This is the most complex possible URL part, which needs its own grammar to be implemented (hardcoded, no symbolic table)
-    See: https://github.wdf.sap.corp/ODfuzz/ODfuzz/blob/master/doc/architecture.rst#filter-grammar
+    See: https://github.com/SAP/odfuzz/blob/master/doc/architecture.rst#filter-grammar
 
     It needs to be also implemented on backend by developer, so potentially more prone to find unhandled exceptions in responses here.
     """
